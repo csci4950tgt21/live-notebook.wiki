@@ -1,0 +1,1 @@
+The configuration of the extension is located as part of the VSCode Workspace settings in (`File`-`Preferences`-)`Settings`-`Extensions`-`Live Notebook`.
