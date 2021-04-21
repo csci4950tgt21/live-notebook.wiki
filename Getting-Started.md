@@ -9,7 +9,7 @@ Are we still publishing to the VSCode store?
 - ## Configuration
   Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Configuration-Format) for information on the configuration.
 - ## Hover
-  Add link here.
+  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Hover) for information on Hover.
 - ## Sidebar
   Add link here.
 - ## Underline
