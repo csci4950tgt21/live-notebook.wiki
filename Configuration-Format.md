@@ -1,1 +1,24 @@
-The configuration of the extension is located as part of the VSCode Workspace settings in (`File`-`Preferences`-)`Settings`-`Extensions`-`Live Notebook`.
+The configuration of the extension is located as part of the VSCode Workspace settings in (`File`-`Preferences`-)`Settings`-`Extensions`-`Live Notebook`. Create the records for `live-notebook.*` if they do not exist, even though default configs should be usually loaded the first time you try to edit this.
+
+## Regular Expressions
+All regular expressions for types of string that you wish to match will be under `live-notebook.regexes` of the configuration. It is a list of specifications of types and regular expressions, each of which contains the following fields,
+
+| field | type | value |
+|-------|------|-------|
+|  type |string| a name for the type of strings that the following regex matches, to be referenced in the API Section (`live-notebook.apis`) of the configuration |
+| regex |string| a regular expression to specify the type of strings |
+
+
+For example, one entry in this section for URL could look like
+```javascript
+// "live-notebook.regexes" : [
+// ...
+	{
+		"type": "URL",
+		"regex": "(?<=\\s|^)(https?://)?(www\\.)?[a-z0-9]+([\\-\\.]{1}[a-z0-9]+)*\\.[a-z]{2,5}(:[0-9]{1,5})?(/.*)?(?=\\s|$)"
+	}
+// ...
+// ]
+```
+
+## APIs
