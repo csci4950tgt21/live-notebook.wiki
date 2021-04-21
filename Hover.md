@@ -1,0 +1,1 @@
+The Hover feature of Live Notebook allows users to quickly gain information about a text token. Simply place your mouse cursor over underlined text (tokens) and API information will be displayed based on the type of token, and on the configuration/mapping of the users APIs.
