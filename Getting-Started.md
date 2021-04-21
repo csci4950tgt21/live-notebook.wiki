@@ -1,3 +1,4 @@
+# What is Live Notebook?
 Live Notebook is an extension for the VSCode editor which can be found [here](https://code.visualstudio.com/). Live Notebook allows users to instantly label tokens in a text document and, at the user's discretion, perform and display the results of API calls performed on these tokens. For it's intended purpose, Live Notebook will allow security technicians to quickly identify malicious URL and IP adressess in network logs, using the APIs they trust for identification.
 
 Live Notebook is configurable, and allows the user to quickly add and remove APIs. The user may also add and remove their own token types, using regular expressions.
