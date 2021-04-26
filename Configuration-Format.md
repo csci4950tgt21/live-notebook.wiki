@@ -26,5 +26,5 @@ APIs are defined in the `live-notebook.apis` section of the configuration. An AP
 
 | field | type | value |
 |-------|------|-------|
-|  type |string| a name for the type of strings that the following regex matches, to be referenced in the API Section (`live-notebook.apis`) of the configuration |
-| regex |string| a regular expression to specify the type of strings |
+|  name |string| The name of the API. The name will be used for display only. Internally, each API is given a unique ID when loaded. |
+| url |string| The url of the API. The url may contain necessary url search parameters at the end, such as ?apikey=42, if so these values can be left there, or defined in the 'query' field. Behavior is undefined when putting parameters in both the url and the 'query' field, so please choose one or the other.|
