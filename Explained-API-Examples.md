@@ -1,4 +1,8 @@
 ### EXAMPLE APIS
+###### URL SEARCH PARAM API
+This is an example of an api that makes use of url search params. Originally you might have the url field be:
+
+`https://w;.livenotebookfakenotrealapi.com?apiKey=fakeapikey2&domainName={live-notebook.stringOfInterest}&outputFormat=JSON`
 
 ```javascript
 {
