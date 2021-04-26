@@ -1,28 +1,35 @@
 ```javascript
 {
-							"name": "WhoIsXmlAPI",
-							"url": "https://www.whoisxmlapi.com/whoisserver/WhoisService",
-							"method": "GET",
-							"query": [
-								{
-									"name" : "apiKey",
-									"value": "API_KEY_HERE"
-								},
-								{
-									"name" : "domainName",
-									"value": "{live-notebook.stringOfInterest}"
-								},
-								{
-									"name" : "outputFormat",
-									"value" : "JSON"
-								}
-								
-							],
-							"type": [
-								"URL",
-								"IP",
-								"EMAIL"
-							],
-							"isSidePanelAPI": true 
-						}
+    "name": "My Example API One",
+    "url": "https://w;.livenotebookfakenotrealapi.com",
+    "method": "GET",
+    "query": [
+        {
+            "name" : "apiKey",
+            "value": "API_KEY_HERE"
+        },
+        {
+            "name" : "domainName",
+            "value": "{live-notebook.stringOfInterest}"
+        },
+        {
+            "name" : "outputFormat",
+            "value" : "JSON"
+        }							
+    ],
+    "type": [
+        "URL",
+        "IP",
+        "EMAIL"
+    ],
+    "mapping": {
+	"last_analysis_stats": {
+		"harmless": "data.attributes.last_analysis_stats.harmless",
+		"malicious": "data.attributes.last_analysis_stats.malicious",
+		"suspicious": "data.attributes.last_analysis_stats.suspicious",
+		"timeout": "data.attributes.last_analysis_stats.timeout",
+		"undetected": "data.attributes.last_analysis_stats.undetected"
+	},
+    }
+}
 ```
