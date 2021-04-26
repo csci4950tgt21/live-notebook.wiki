@@ -1,0 +1,1 @@
+Explain the mapping field of the configuration.
