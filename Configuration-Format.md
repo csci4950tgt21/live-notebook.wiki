@@ -37,5 +37,5 @@ APIs are defined in the `live-notebook.apis` section of the configuration. An AP
 | vturl2 |string| The vturl2 field is specific to the VirusTotal v3 API, for the analysis request. It should likely be `https://www.virustotal.com/api/v3/analyses/` |
 
 
-
-Explain {live-notebook.stringOfInterest} here.
+###### How to add the token to your search?
+You may see `{live-notebook.stringOfInterest}` in examples, or you may be wondering how to add the URL, IP, or EMAIL address found by the extension into your API request. This is done with `{live-notebook.stringOfInterest}`. For any instance in the configuration where this value is found it will be identified and replaced with the token being search by the URL. Examples of places where you could use this string would be in the fields url, query, headers and body. Helpful examples may, again, be found [here](https://github.com/csci4950tgt21/live-notebook/wiki/Explained-API-Examples).
