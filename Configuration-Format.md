@@ -28,3 +28,4 @@ APIs are defined in the `live-notebook.apis` section of the configuration. An AP
 |-------|------|-------|
 |  name |string| The name of the API. The name will be used for display only. Internally, each API is given a unique ID when loaded. |
 | url |string| The url of the API. The url may contain necessary url search parameters at the end, such as ?apikey=42, if so these values can be left there, or defined in the `query` field. Behavior is undefined when putting parameters in both the url and the `query` field, so please choose one or the other. Also note that parameters may need to instead be present in the headers or the body field depending on the type of API. |
+| method |string| The Method by which to make a request to the API. Supported methods are POST, GET, and VirusTotal. VirusTotal is specific to the VirusTotal v3 API, and does not apply for all VirusTotal APIs. |
