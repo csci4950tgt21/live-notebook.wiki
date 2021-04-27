@@ -22,7 +22,7 @@ For example, one entry in this section for URL could look like
 ```
 
 ## APIs
-APIs are defined in the `live-notebook.apis` section of the configuration. An API can have several different combinations of fields depending on how it works, so it is important that you understand your API's request and response formats before attempting to enter it into the configuration.
+APIs are defined in the `live-notebook.apis` section of the configuration. An API can have several different combinations of fields depending on how it works, so it is important that you understand your API's request and response formats before attempting to enter it into the configuration. 
 
 | field | type | value |
 |-------|------|-------|
