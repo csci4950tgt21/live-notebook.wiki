@@ -33,5 +33,9 @@ APIs are defined in the `live-notebook.apis` section of the configuration. An AP
 | mapping |JSON| The mapping field helps the extension map values from an API response to an internal common data model. This helps us display results from diverse APIs in a similar manner, but is somewhat limiting in the names of fields. For an in depth example look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Mapping-(API-to-Hover)). |
 | headers |JSON| If your API requires headers they should be defined here, as a set (not a list) of JSON fields. Check [API Examples](https://github.com/csci4950tgt21/live-notebook/wiki/Explained-API-Examples) for a case study. |
 | body |JSON| If your API request is done via a POST request it may require a body. The body can be added as a set of JSON fields in the body field. Check [API Examples](https://github.com/csci4950tgt21/live-notebook/wiki/Explained-API-Examples) for a case study. |
-| query |LIST OF JSON| The query field is meant for search parameters that would normally be in the url, such as ?apikey=42. Each list entry in the query field should have a `"name"` field such as `"name":"apikey"` and a `"value"` field, such as `"value":"42"`.|
+| query |LIST OF JSON| The query field is meant for search parameters that would normally be in the url, such as ?apikey=42. Each list entry in the query field should have a `"name"` field such as `"name":"apikey"` and a `"value"` field, such as `"value":"42"`. Check [API Examples](https://github.com/csci4950tgt21/live-notebook/wiki/Explained-API-Examples) for a case study. |
+| vturl2 |string| The vturl2 field is specific to the VirusTotal v3 API, for the analysis request. It should likely be `https://www.virustotal.com/api/v3/analyses/` |
+
+
+
 Explain {live-notebook.stringOfInterest} here.
