@@ -29,5 +29,8 @@ APIs are defined in the `live-notebook.apis` section of the configuration. An AP
 |  name |string| The name of the API. The name will be used for display only. Internally, each API is given a unique ID when loaded. |
 | url |string| The url of the API. The url may contain necessary url search parameters at the end, such as ?apikey=42, if so these values can be left there, or defined in the query field. Behavior is undefined when putting parameters in both the url and the query field, so please choose one or the other. Also note that parameters may need to instead be present in the headers or the body field depending on the type of API. |
 | method |string| The Method by which to make a request to the API. Supported methods are POST, GET, and VirusTotal. VirusTotal is specific to the VirusTotal v3 API, and does not apply for all VirusTotal APIs. |
-| type |list of strings| The field type corresponds to a user defined type in `live-notebook.regexes`. An API can have multiple types defined, and will be called on all matching tokens of those types.
-| mapping |JSON| The mapping field helps the extension map values from an API response to an internal common data model. This helps us display results from diverse APIs in a similar manner, but is somewhat limiting in the names of fields. For an in depth example look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Mapping-(API-to-Hover)).
+| type |list of strings| The field type corresponds to a user defined type in `live-notebook.regexes`. An API can have multiple types defined, and will be called on all matching tokens of those types. |
+| mapping |JSON| The mapping field helps the extension map values from an API response to an internal common data model. This helps us display results from diverse APIs in a similar manner, but is somewhat limiting in the names of fields. For an in depth example look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Mapping-(API-to-Hover)). |
+| headers |JSON| If your API requires headers they should be defined here, as a set of JSON fields. |
+
+Explain {live-notebook.stringOfInterest} here.
