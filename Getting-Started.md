@@ -12,8 +12,8 @@ Are we still publishing to the VSCode store?
 - ## Hover
   Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Hover) for information on Hover.
 - ## Sidebar
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Sidebar) for information on Hover.
+  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Sidebar) for information on the Sidebar.
 - ## Underline
-  Add link here.
+  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Underline) for information on Underline.
 - ## Caching
-  Add link here.
+  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Caching) for information on Caching.
