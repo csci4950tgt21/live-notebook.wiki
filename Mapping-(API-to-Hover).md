@@ -48,6 +48,8 @@ Let us say that your API returns a response of the same structure as the followi
 A mapping for this structure to the common data model may look like the following:
 ```javascript
 {
+    // Other API JSON here...
+
     "mapping": {
         "harmful": "data.analysis.dangerous",
         "total_votes": {
