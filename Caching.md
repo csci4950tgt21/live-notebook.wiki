@@ -1,1 +1,1 @@
-Do caching here.
+All API responses are automatically cached locally. The cache will be cleared on restart, and also when changes are made to the configuration.
