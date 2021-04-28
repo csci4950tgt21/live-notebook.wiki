@@ -57,3 +57,6 @@ A mapping for this structure to the common data model may look like the followin
     }
 }
 ```
+- Note that the common data model fields go on the left side, and the API fields go on the right.
+- Note that API fields that are nested have their parent fields listed first, with periods in between.
+- Note that for nested common data model fields, like `total_votes`, you do not have to define all of the subfields, only the ones you are using. In this case, malicious is defined and harmless is not.
