@@ -30,4 +30,18 @@ type: string,
 harmful: string | boolean | JSON
 ````
 #### How To Write A Mapping
-When writing a mapping you need to know exactly what fields an API responds with
+When writing a mapping you need to know with exactly what fields an API responds. Then you must decide to which attribute of the common data model you want that field mapped. Once you know both, you can define or update an APIs mapping field in the configuration.
+
+###### Example Of API Mapping
+Let us say that your API returns a response of the same structure as the following:
+```javascript
+{
+data: {
+    analysis: {
+        dangerous: true,
+        voteharmful: 20
+    },
+    whoisreport: "The whois report would have to be a string for the current internal common data model"
+}
+}
+```
