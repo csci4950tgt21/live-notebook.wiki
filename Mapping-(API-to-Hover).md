@@ -4,3 +4,25 @@ Security APIs have a broad range of responses and formats. In order to account f
 If beneficial to users, this may be a feature to change in future development, so that users can define their own data models for each API, instead of needing to conform to a common model.
 
 #### Common Data Model
+The following is the basic layout of the common data model. All fields are optionally displayed depending on if the config-defined API has a mapping for that field.
+
+```json
+last_modification_date: number | string,
+last_analysis_stats: {
+    harmless: number,
+    malicious: number,
+    suspicious: number,
+    timeout: number,
+    undetected: number,
+},
+reputation: number,
+tags: Array<string>,
+total_votes: {
+    harmless: number,
+    malicious: number,
+},
+whois: string,
+link_self: string,
+type: string,
+harmful: string | boolean | JSON
+````
