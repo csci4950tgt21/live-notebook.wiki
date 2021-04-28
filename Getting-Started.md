@@ -4,7 +4,7 @@ Live Notebook is an extension for the VSCode editor which can be found [here](ht
 Live Notebook is configurable, and allows the user to quickly add and remove APIs. The user may also add and remove their own token types, using regular expressions.
 
 # Installation
-Are we still publishing to the VSCode store?
+Currently a stub.
 
 # Features
 - ## Configuration
