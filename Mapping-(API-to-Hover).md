@@ -6,7 +6,7 @@ If beneficial to users, this may be a feature to change in future development, s
 #### Common Data Model
 The following is the basic layout of the common data model. All fields are optionally displayed depending on if the config-defined API has a mapping for that field.
 
-```json
+```javascript
 last_modification_date: number | string,
 last_analysis_stats: {
     harmless: number,
