@@ -1,1 +1,1 @@
-Do underline here.
+The live-notebook extension will automatically underline all matched tokens, as defined in the regexes part of the configuration. You may hover over a token to see it's type based on these user defined regexes.
