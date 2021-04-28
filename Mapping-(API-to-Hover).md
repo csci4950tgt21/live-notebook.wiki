@@ -36,12 +36,12 @@ When writing a mapping you need to know with exactly what fields an API responds
 Let us say that your API returns a response of the same structure as the following:
 ```javascript
 {
-data: {
-    analysis: {
-        dangerous: true,
-        voteharmful: 20
-    },
-    whoisreport: "The whois report would have to be a string for the current internal common data model"
-}
+    data: {
+        analysis: {
+            dangerous: true,
+            voteharmful: 20
+        },
+        whoisreport: "The whois report would have to be a string for the current internal common data model"
+    }
 }
 ```
