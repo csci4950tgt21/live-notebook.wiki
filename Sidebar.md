@@ -1,3 +1,3 @@
 The sidebar currently displays whois reports from whoisxml. The sidebar can be activated by hovering over a token, and clicking the yellow lightbulb. This will open up a new sidepanel with whois data for the token.
 
-For more information on the current configuration of the sidepanel, look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Configuration-Format) at the bottom of the page in `How does the API used in the sidebar work with the configuration?`.
+For more information on the current configuration of the sidepanel, look [here](Configuration-Format) at the bottom of the page in `How does the API used in the sidebar work with the configuration?`.
