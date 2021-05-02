@@ -8,12 +8,12 @@ Currently a stub.
 
 # Features
 - ## Configuration
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Configuration-Format) for information on the configuration.
+  Look [here](Configuration-Format) for information on the configuration.
 - ## Hover
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Hover) for information on Hover.
+  Look [here](Hover) for information on Hover.
 - ## Sidebar
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Sidebar) for information on the Sidebar.
+  Look [here](Sidebar) for information on the Sidebar.
 - ## Underline
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Underline) for information on Underline.
+  Look [here](Underline) for information on Underline.
 - ## Caching
-  Look [here](https://github.com/csci4950tgt21/live-notebook/wiki/Caching) for information on Caching.
+  Look [here](Caching) for information on Caching.
