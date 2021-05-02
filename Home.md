@@ -1,3 +1,3 @@
 ## Welcome to the live-notebook wiki!
 
-[Getting Started](Getting-Started.md)
+[Getting Started](Getting-Started)
