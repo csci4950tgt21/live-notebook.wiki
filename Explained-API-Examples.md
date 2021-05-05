@@ -11,20 +11,11 @@ This is messy, and makes your configuration unreadable, so instead you can choos
     "name": "My Example API One",
     "url": "https://w;.livenotebookfakenotrealapi.com",
     "method": "GET",
-    "query": [
-        {
-            "name" : "apiKey",
-            "value": "API_KEY_HERE"
-        },
-        {
-            "name" : "domainName",
-            "value": "{live-notebook.stringOfInterest}"
-        },
-        {
-            "name" : "outputFormat",
-            "value" : "JSON"
-        }							
-    ],
+    "query": {
+        "apikey","API_KEY_HERE",
+        "domainName","{live-notebook.stringOfInterest}",
+        "outputFormat","JSON"
+    },
     "type": [
         "URL",
         "IP",
