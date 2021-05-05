@@ -4,7 +4,7 @@ This is an example of an api that makes use of url search parameters. Originally
 
 `https://w;.livenotebookfakenotrealapi.com?apiKey=fakeapikey2&domainName={live-notebook.stringOfInterest}&outputFormat=JSON`
 
-This is messy, and makes your configuration unreadable, so instead you can choose to put your API parameters into the query field. You do this by removing everything after the ? in the url. You then must define a query field of type list, and, for each separate search parameter you must add a name and a value. Then, internally we can rebuild the above url from the query field of the configuration when it is necessary to make an API call.
+This is messy, and makes your configuration unreadable, so instead you can choose to put your API parameters into the query field. You do this by removing everything after the ? in the url. You then must define a query field of nested JSON, and, for each separate search parameter you must add a key and value. Then, internally we can rebuild the above url from the query field of the configuration when it is necessary to make an API call.
 
 ```javascript
 {
@@ -12,7 +12,7 @@ This is messy, and makes your configuration unreadable, so instead you can choos
     "url": "https://w;.livenotebookfakenotrealapi.com",
     "method": "GET",
     "query": {
-        "apikey","API_KEY_HERE",
+        "apikey","fakeapikey2",
         "domainName","{live-notebook.stringOfInterest}",
         "outputFormat","JSON"
     },
