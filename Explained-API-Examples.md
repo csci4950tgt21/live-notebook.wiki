@@ -30,12 +30,14 @@ This is messy, and makes your configuration unreadable, so instead you can choos
 ```
 
 ###### HEADERS API
-If your API uses headers in some manner to convey data about a search, they should be added to the API JSON like so:
+If your API uses headers in some manner to convey data about a search, they should be added to the API JSON in the ```"headers"``` field. The name of the header goes on the left, and the value goes on the right.
 ```javascript
 {
     ....REQUIRED API FIELDS HERE....
     "headers": {
-        "x-apikey": "42fakeapikey765"
+        "x-apikey": "42fakeapikey765",
+        "fieldname": "value",
+        "fieldname2": "value2"
     }
 }
 ```
