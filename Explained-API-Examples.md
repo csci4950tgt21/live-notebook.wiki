@@ -43,4 +43,4 @@ If your API uses headers in some manner to convey data about a search, they shou
 ```
 
 ###### POST API WITH BODY
-***Although GET requests may technically have a body, we do not currently support using bodies with GET requests.***
+***We do not support or internally use bodies with GET requests, if you add a body for a GET request it will be discarded.***
