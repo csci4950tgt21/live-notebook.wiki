@@ -64,9 +64,9 @@ If your API requires a body to be passed with a call, then it should be added to
 	        "URL"
 	    ],
 	    "threatEntries": [
-	    {
+	        {
 	        "url": "{live-notebook.stringOfInterest}"
-	    }
+	        }
 	    ]
         }
     }
