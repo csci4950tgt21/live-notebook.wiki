@@ -44,3 +44,31 @@ If your API uses headers in some manner to convey data about a search, they shou
 
 ###### POST API WITH BODY
 ***We do not support or internally use bodies with GET requests, if you add a body for a GET request it will be discarded.***
+If your API requires a body to be passed with a call, then it should be added to the API JSON in the ```"body"``` field. Any JSON formatted data may be nested inside of the ```"body"``` field.
+```javascript
+{
+    ....REQUIRED API FIELDS HERE....
+    "body": {
+        "threatInfo": {
+	    "threatTypes": [
+		"UNWANTED_SOFTWARE",
+		"MALWARE",
+		"THREAT_TYPE_UNSPECIFIED",
+		"SOCIAL_ENGINEERING",
+		"POTENTIALLY_HARMFUL_APPLICATION"
+	    ],
+	    "platformTypes": [
+	        "ANY_PLATFORM"
+	    ],
+	    "threatEntryTypes": [
+	        "URL"
+	    ],
+	    "threatEntries": [
+	    {
+	        "url": "{live-notebook.stringOfInterest}"
+	    }
+	    ]
+        }
+    }
+}
+```
