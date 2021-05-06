@@ -28,3 +28,14 @@ This is messy, and makes your configuration unreadable, so instead you can choos
     }
 }
 ```
+
+###### HEADERS API
+If your API uses headers in some manner to convey data about a search, they should be added to the API JSON like so:
+```javascript
+{
+    ....REQUIRED API FIELDS HERE....
+    "headers": {
+        "x-apikey": "42fakeapikey765"
+    }
+}
+```
